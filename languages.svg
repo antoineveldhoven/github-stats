@@ -134,28 +134,28 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #f1e05a; 
-  width: 41.048%;
+  width: 41.023%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 28.691%;
+  width: 28.673%;
 " class="progress-item"></span><span style="
   background-color: #4F5D95; 
-  width: 14.161%;
+  width: 14.152%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 5.218%;
+  width: 5.274%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 3.344%;
+  width: 3.342%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 3.206%;
+  width: 3.205%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 2.077%;
+  width: 2.076%;
 " class="progress-item"></span><span style="
   background-color: #7355dd; 
-  width: 1.431%;
+  width: 1.430%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
   width: 0.212%;
@@ -233,7 +233,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">JavaScript</span>
-  <span class="percent">41.05%</span>
+  <span class="percent">41.02%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -249,7 +249,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">CSS</span>
-  <span class="percent">28.69%</span>
+  <span class="percent">28.67%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -265,7 +265,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">PHP</span>
-  <span class="percent">14.16%</span>
+  <span class="percent">14.15%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -281,7 +281,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Java</span>
-  <span class="percent">5.22%</span>
+  <span class="percent">5.27%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
